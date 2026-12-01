@@ -38,6 +38,7 @@ use {
         vim.cmd("colorscheme rose-pine")
     end
 }
+use("sphamba/smear-cursor.nvim")
 use { 'nvim-telescope/telescope-fzf-native.nvim', run = 'make' }
 use ('ThePrimeagen/vim-be-good')
 use('ThePrimeagen/harpoon')
